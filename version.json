@@ -1,26 +1,22 @@
 {
-  "version": "1.0.8",
+  "version": "1.0.9",
   "app_name": "The Ultimate Dubber",
   "app_code": "T-002",
   "release_date": "2026-12-27",
-  "download_url": "https://github.com/Sovannykhem/theultimatedubber/releases/download/v1.0.8/update_patch.zip",
+  "download_url": "https://github.com/Sovannykhem/theultimatedubber/releases/download/v1.0.9/update_patch.zip",
   "github_repo": "Sovannykhem/theultimatedubber",
   "changelog": [
-    "Smart adaptive audio overlap correction targeting 120ms natural dialogue gaps (1.15x normal / 1.30x rescue tempo)",
-    "Separated global playback speed from per-segment voice speed with accurate timestamp synchronization",
-    "Signed binary-only Ed25519 updater migration with 90s cold-start health check and transactional rollback",
-    "Backward-compatible tiny legacy launchers and safe Desktop/Start Menu shortcut migration to TheUltimateDubber.exe",
-    "Hardened HTTPS TLS certificate bundling (certifi CA allowlist) and removed readable updater.py from distributions",
-    "Fixed WebSocket shutdown handling and HTTP 500 error when synthesizing without loaded video (media_info=None)",
-    "Refreshed PyArmor protection for core licensing, Seed-VC, and runtime path modules",
-    "Improved post-update project restoration and acknowledgement reliability"
+    "Auto-update verification release (v1.0.8 -> v1.0.9) built on verified commit c8c5c3d",
+    "Validates end-to-end Ed25519-signed in-app auto-update and SHA-256 integrity checking",
+    "Validates signed binary-only updater migration and 90-second cold-start health verification",
+    "Preserves customer projects, licenses, configurations, and installed AI models/runtimes"
   ],
-  "sha256": "22e59e9f276f464a7d42ff50b6bed9ffe32952cf9b3bfeaf39f242a6257b496e",
-  "file_size": 128013858,
+  "sha256": "34a63fa1e971041e6bc18e5c29ec1b15936d939134c491563771ce1c0e1b0f35",
+  "file_size": 128013571,
   "package_name": "update_patch.zip",
-  "package_sha256": "22e59e9f276f464a7d42ff50b6bed9ffe32952cf9b3bfeaf39f242a6257b496e",
-  "package_size": 128013858,
-  "signature_url": "https://github.com/Sovannykhem/theultimatedubber/releases/download/v1.0.8/version.json.sig",
+  "package_sha256": "34a63fa1e971041e6bc18e5c29ec1b15936d939134c491563771ce1c0e1b0f35",
+  "package_size": 128013571,
+  "signature_url": "https://github.com/Sovannykhem/theultimatedubber/releases/download/v1.0.9/version.json.sig",
   "compatible_versions": [
     "*"
   ],
@@ -231,11 +227,11 @@
     "_internal/pythonnet/runtime/System.AppContext.dll": "9dc115ac4aadd6a94d87c7a8a3f61803cc25a3d73501d7534867df6b0d8a0d39",
     "_internal/pythonnet/runtime/System.Collections.Concurrent.dll": "cc62f3b867d50083c2932061f20662c698d2e1a741c4d2f9df1fd2d435e3ef3c",
     "_internal/pythonnet/runtime/System.Collections.NonGeneric.dll": "529943c0cdf24f57e94bf03fac5f40b94a638625027a02df79e1e8cb5d9bc696",
-    "version.json": "16e86819e3c6246780e7616ce3613be992cc0f65d1dddc2357d36d78ecba22bb",
+    "version.json": "022653395ebbf3727ff3d56c952e2805445d724bd368cf4d9294a3e523e432ff",
     "TheUltimateDubber-V-1.0.5.exe": "0174bb64173b299684345efd81d460d45d2e5ef737f7e02aa960ce7e8d5783a2",
     "TheUltimateDubber-V-1.0.6.exe": "0174bb64173b299684345efd81d460d45d2e5ef737f7e02aa960ce7e8d5783a2",
     "updater_migration/runner.bin": "57b8152267b5edda7bf31f430c855604b74ae95684178946a57bcadc2fc59ea7",
-    "updater_migration/runner.json": "642694c12382b300dfdc891af10a8b0f3901047834fb709069744d3eacb9c8ba",
-    "updater_migration/runner.json.sig": "8b7eb041c7e3c886c40cd568b1d8f4e8d535ce6f8c7261b07d4ab45418b1f991"
+    "updater_migration/runner.json": "37e414d7b719524ca96a4b12c3f5d35631fa7e565e6461a173e1b9a48da3a7be",
+    "updater_migration/runner.json.sig": "4183cceb1ebd9beb0547936b0a04ae7b04082cb4e3b6216669a98864ccfcab22"
   }
 }
